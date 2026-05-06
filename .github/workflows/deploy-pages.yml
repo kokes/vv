@@ -27,7 +27,7 @@ jobs:
 
       - name: inject a large json file
         run: |
-          curl -O data.json https://www.volby.cz/opendata/prez2023nss/geo/vol_okrsky_2022g100.geojson
+          wget -O data.json https://www.volby.cz/opendata/prez2023nss/geo/vol_okrsky_2022g100.geojson
 
 
       - name: Upload GitHub Pages artifact
